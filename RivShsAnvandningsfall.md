@@ -1,5 +1,3 @@
-
-
 # Krav på SHS meddelandet
 
   * Varje RIV-tjänst mappas till en specifik SHS produkt
@@ -28,9 +26,9 @@ Exempel:
 
 Övergripande sekvensdiagram för synkrona RIV-SHS-funktionen:
 
-![http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Sequence%20Overview.png](http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Sequence%20Overview.png)
+![images/RIV-SHS%20Sequence%20Overview.png](images/RIV-SHS%20Sequence%20Overview.png)
 
-![http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Mapping.png](http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Mapping.png)
+![images/RIV-SHS%20Mapping.png](images/RIV-SHS%20Mapping.png)
 
 När ett RIV-formatterat SOAP-anrop anländer till bryggan från NTP:
 
@@ -44,7 +42,7 @@ När ett RIV-formatterat SOAP-anrop anländer till bryggan från NTP:
 
 ## SHS-RIV konvertering
 
-![http://wiki.inera-axel.googlecode.com/git/images/SHS-RIV%20Mapping.png](http://wiki.inera-axel.googlecode.com/git/images/SHS-RIV%20Mapping.png)
+![images/SHS-RIV%20Mapping.png](images/SHS-RIV%20Mapping.png)
 
 När ett SHS-meddelande ska skickas till RIV NTP:
 

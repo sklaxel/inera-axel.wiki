@@ -1,28 +1,26 @@
-
-
 # Komponenter
 
 ## shs-receiveservice
 
 Komponenten 'shs-receiveservice' är den styrande komponenten som tar emot meddelandet och styr flödet.
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice.png](http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice.png)
+![images/shs-receiveservice.png](images/shs-receiveservice.png)
 
 Sekvensdiagram på mottagning och routning av ett asynkront shs-meddelande.
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice-asynch-seq-1a.png](http://wiki.inera-axel.googlecode.com/git/images/shs-receiveservice-asynch-seq-1a.png)
+![images/shs-receiveservice-asynch-seq-1a.png](images/shs-receiveservice-asynch-seq-1a.png)
 
 
 
 ## shs-deliveryservice
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice.png](http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice.png)
+![images/shs-deliveryservice.png](images/shs-deliveryservice.png)
 
 Sekvensdiagram på listning och hämtning av inlämnade meddelanden.
 
 Komponenten 'shs-deliveryservice' är den styrande komponenten som tar emot anrop av affärssystem eller adaptrar.
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice-sequence.png](http://wiki.inera-axel.googlecode.com/git/images/shs-deliveryservice-sequence.png)
+![images/shs-deliveryservice-sequence.png](images/shs-deliveryservice-sequence.png)
 
 ## shs-router
 
@@ -30,11 +28,11 @@ Innehåller logik för att slå upp externa och interna mottagare, samt synkrona
 
 För externa mottagare slås HTTP-adress upp i katalogtjänsten.
 
-![http://wiki.inera-axel.googlecode.com/git/images/routing.png](http://wiki.inera-axel.googlecode.com/git/images/routing.png)
+![images/routing.png](images/routing.png)
 
 Lokala synkrona mottagare, även kallade _pluginer_, hanteras genom att servern (genom denna komponent) håller reda på vilka pluginer som är registrerade genom ett s.k. whiteboard-pattern:
 
-![http://wiki.inera-axel.googlecode.com/git/images/Axel%20Plugin%20system.png](http://wiki.inera-axel.googlecode.com/git/images/Axel%20Plugin%20system.png)
+![images/Axel%20Plugin%20system.png](images/Axel%20Plugin%20system.png)
 
 Router-implementationen plockar upp och håller reda på alla exponerade interface av typen _ShsPluginRegistration_ och frågar respektive plugin om de är intresserade av ett meddelande genom att skicka in SHS-labeln till _getEndpointUri(ShsLabel label)_-metoden. Den första plugin i listan som svarar med ett icke-null får meddelandet skickat till sig på den URL den har svarat med.
 
@@ -69,7 +67,7 @@ Syftet är bland annat att begränsa storleken på databasen, rensa bort meddela
 
 Jobben är schedulerade m.h.a quartz i ett camel-context i denna komponent. Dessa jobb anropar sedan tjänster i shs messagelog-komponenten.
 
-Se även [konfigurationsfilen](AxelKonfiguration#se.inera.axel.shs.broker.cfg.md) och [övervakningspunkterna](AxelOvervakning#shs-scheduler.md) för denna komponent.
+Se även [konfigurationsfilen](AxelKonfiguration#se.inera.axel.shs.broker.cfg) och [övervakningspunkterna](AxelOvervakning#shs-scheduler) för denna komponent.
 
 
 ## shs-cmdline
@@ -77,23 +75,23 @@ Se även [konfigurationsfilen](AxelKonfiguration#se.inera.axel.shs.broker.cfg.md
 Innehåller en SHS kommandoradsklient som kan användas för att skicka och hämta SHS-meddelanden. Kan t.ex. användas för att testa
 setuper, men även, givetvis, för enklare script-integrationer mellan affärssystem och SHS-nätverket.
 
-Denna är implementerad med Apache Camel och använder sig av modulen [shs-camel](#shs-camel.md).
+Denna är implementerad med Apache Camel och använder sig av modulen [shs-camel](#shs-camel).
 
-Se även [användarhandledningen](ShsCmdlineManual.md) av denna kommandoradsklient.
+Se även [användarhandledningen](ShsCmdlineManual) av denna kommandoradsklient.
 
 ## shs-camel
 
-Denna modul innehåller processorer och typ-konverterare m.m. som bygger på modulen [shs-protocol](#shs-protocol.md), men är anpassade för Apache Camel.
+Denna modul innehåller processorer och typ-konverterare m.m. som bygger på modulen [shs-protocol](#shs-protocol), men är anpassade för Apache Camel.
 
 Med dessa blir det lättare att göra mer direkta SHS-integrationer i Camel som då fullt ut kan utnyttja alla EIP-patterns, protokoll-adaptrar och möjligheter i dessa plattformar.
 
-Se [utvecklarhandledningen](ShsCamelManual.md) för denna modul.
+Se [utvecklarhandledningen](ShsCamelManual) för denna modul.
 
 Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html)
 
 **Obs** Denna version är en tidig version som inte riktigt motsvarar det som är planerat.
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-camel-converter.png](http://wiki.inera-axel.googlecode.com/git/images/shs-camel-converter.png)
+![images/shs-camel-converter.png](images/shs-camel-converter.png)
 
 
 ## shs-protocol
@@ -102,19 +100,19 @@ Innehåller XML- och MIME-strukturer som motsvarar SHS1.2-formatet, samt marshal
 
 Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html)
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-protocol.png](http://wiki.inera-axel.googlecode.com/git/images/shs-protocol.png)
+![images/shs-protocol.png](images/shs-protocol.png)
 
 ## shs-broker-api
 
-Denna modul innhåller API för de funktioner och tjänster som används av SHS-brokerns [#shs-receiveservice](#shs-receiveservice.md) och [#shs-deliveryservice](#shs-deliveryservice.md) för att implementera logiken i SHS 1.2-implementationen.
+Denna modul innhåller API för de funktioner och tjänster som används av SHS-brokerns [#shs-receiveservice](#shs-receiveservice) och [#shs-deliveryservice](#shs-deliveryservice) för att implementera logiken i SHS 1.2-implementationen.
 
 Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html)
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-services.png](http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-services.png)
+![images/shs-broker-api-services.png](images/shs-broker-api-services.png)
 
-Som synes mostsvarar de flesta interface accesslager till olika data-källor. Dessa datakällor administreras via särskilda admin-tjänster per komponent. Adminstjänsterna kan t.ex. användas av ett admin-gränssnitt (Se [#shs-webconsole](#shs-webconsole.md)) eller exponeras som REST-tjänster.
+Som synes mostsvarar de flesta interface accesslager till olika data-källor. Dessa datakällor administreras via särskilda admin-tjänster per komponent. Adminstjänsterna kan t.ex. användas av ett admin-gränssnitt (Se [#shs-webconsole](#shs-webconsole)) eller exponeras som REST-tjänster.
 
-![http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-admin-services.png](http://wiki.inera-axel.googlecode.com/git/images/shs-broker-api-admin-services.png)
+![images/shs-broker-api-admin-services.png](images/shs-broker-api-admin-services.png)
 
 
 ## shs-webconsole
@@ -123,7 +121,7 @@ Admingränssnittet beskrivs i AxelAdministration och är implementerat med [Apac
 
 I huvudsak dessa komponenter används för SHS admin-gränssnitt:
 
-![http://wiki.inera-axel.googlecode.com/git/images/SHS%20Webconsole.png](http://wiki.inera-axel.googlecode.com/git/images/SHS%20Webconsole.png)
+![images/SHS%20Webconsole.png](images/SHS%20Webconsole.png)
 
 # Databaser
 
@@ -138,7 +136,7 @@ Båda dessa finns idag implementerade i MongoDB och den sistnämnda även som en
 
 I denna implementation används [Spring Data MongoDB](http://projects.spring.io/spring-data-mongodb/) som accesslager
 
-![http://wiki.inera-axel.googlecode.com/git/images/messagestore2.png](http://wiki.inera-axel.googlecode.com/git/images/messagestore2.png)
+![images/messagestore2.png](images/messagestore2.png)
 
 ### shs-messagelog-mongodb
 
@@ -220,7 +218,7 @@ eller föredrar att lagra sina filer i ett vanligt filsystem.
 
 Agreementfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
-![http://wiki.inera-axel.googlecode.com/git/images/agreement.png](http://wiki.inera-axel.googlecode.com/git/images/agreement.png)
+![images/agreement.png](images/agreement.png)
 
 ### shs-agreement-mongodb
 
@@ -281,7 +279,7 @@ Agreement-strukturen, _mongoShsAgreement_, ser ut så här:
 
 Produktfilerna lagras som strukturerade dokument i MongoDB-databasen.
 
-![http://wiki.inera-axel.googlecode.com/git/images/product.png](http://wiki.inera-axel.googlecode.com/git/images/product.png)
+![images/product.png](images/product.png)
 
 ### shs-product-mongodb
 
@@ -321,13 +319,13 @@ Produkt-strukturen, _mongoShsProduct_, ser ut så här:
 
 Denna komponent utgör access-lagret för SHS katalogtjänst genom LDAP-protokollet m.h.a. spring-ldap.
 
-Uppslagningarna i _DirectoryService_ cachas i en EHCache-instans som går att [konfigurera](AxelKonfiguration#shs-ehcache.xml.md) som man vill. Detta för att minska anropen till LDAP-katalogen då många meddelanden passerar brokern.
+Uppslagningarna i _DirectoryService_ cachas i en EHCache-instans som går att [konfigurera](AxelKonfiguration#shs-ehcache.xml) som man vill. Detta för att minska anropen till LDAP-katalogen då många meddelanden passerar brokern.
 
 Tjänste-interfacen:
 
-![http://wiki.inera-axel.googlecode.com/git/images/directory.png](http://wiki.inera-axel.googlecode.com/git/images/directory.png)
+![images/directory.png](images/directory.png)
 
 
 Datatyperna:
 
-![http://wiki.inera-axel.googlecode.com/git/images/directory2.png](http://wiki.inera-axel.googlecode.com/git/images/directory2.png)
+![images/directory2.png](images/directory2.png)

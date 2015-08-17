@@ -1,13 +1,10 @@
 # Arkitekturella krav
-## Innehåll
-
-
 
 ## Övergripande arkitekturella krav
 
 ## T-boken
 
-[Följsamhet mot T-bokens styrande principer](Tboken.md)
+[Följsamhet mot T-bokens styrande principer](Tboken)
 
 ## Principer
 

@@ -1,14 +1,12 @@
-
-
 # Komponenter
 
 ## riv-shs-bridge
 
-![http://wiki.inera-axel.googlecode.com/git/images/riv-shs-bridge.png](http://wiki.inera-axel.googlecode.com/git/images/riv-shs-bridge.png)
+![images/riv-shs-bridge.png](images/riv-shs-bridge.png)
 
 ## riv-shs-webconsole
 
-![http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Webconsole.png](http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS%20Webconsole.png)
+![images/RIV-SHS%20Webconsole.png](images/RIV-SHS%20Webconsole.png)
 
 # Databaser
 
@@ -37,8 +35,8 @@ Exponerar följande tjänster:
 | shs2riv     | Camel/HTTP    | Tar emot SHS-meddelanden och konverterar till RIV |
 | RivShsServiceMappingRepository | Java/OSGi     | Hanterar administration av mappningsdatabasen |
 | RivShsMappingService | Java/OSGi     | Mappar mellan SHS-värden och RIV-värden etc. Se RivShsAnvandningsfall |
-| ShsPluginRegistration | OSGi          | Registrerar denna komponent som en synkron plugin i SHS-brokern. Läs mer [här](ShsImplementationsVy#shs-router.md) |
+| ShsPluginRegistration | OSGi          | Registrerar denna komponent som en synkron plugin i SHS-brokern. Läs mer [här](ShsImplementationsVy#shs-router) |
 
 Interface som används av RIV/SHS konverteringsrutinerna för att mappa SHS produkt till RIV-tjänst osv:
 
-![http://wiki.inera-axel.googlecode.com/git/images/riv-shs-api.png](http://wiki.inera-axel.googlecode.com/git/images/riv-shs-api.png)
+![images/riv-shs-api.png](images/riv-shs-api.png)

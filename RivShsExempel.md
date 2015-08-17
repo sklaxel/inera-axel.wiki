@@ -1,4 +1,4 @@
-![http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS-koncept.png](http://wiki.inera-axel.googlecode.com/git/images/RIV-SHS-koncept.png)
+![images/RIV-SHS-koncept.png](images/RIV-SHS-koncept.png)
 
 
 

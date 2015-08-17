@@ -13,7 +13,7 @@ För bakomliggande databas för transaktionsmeddelanden, mappningstabeller och v
 ## Komponenter
 
 ### SHS Server
-Se dokument för [SHS servern](ShsImplementationsVy.md)
+Se dokument för [SHS servern](ShsImplementationsVy)
 
 ### RIV/SHS-brygga
-Se dokument för [RIV/SHS-bryggan](RivShsImplementationsVy.md)
+Se dokument för [RIV/SHS-bryggan](RivShsImplementationsVy)

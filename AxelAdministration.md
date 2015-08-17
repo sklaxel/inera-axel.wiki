@@ -2,16 +2,16 @@
 
 Via Axels webb-baserade adminstrationsgränssnittet kan man bl.a:
 
-  * [Lista och söka](ShsMessageAdministration.md) SHS-meddelanden,
-  * [Administrera SHS-tjänster](ShsServiceAdministration.md) (med adresser, produkter, överenskommelser) servern ska hantera.
-  * [Administrera vilka RIV-tjänster](RivShsServiceAdministration.md) som ska mappas till vilken SHS-tjänst.
+  * [Lista och söka](ShsMessageAdministration) SHS-meddelanden,
+  * [Administrera SHS-tjänster](ShsServiceAdministration) (med adresser, produkter, överenskommelser) servern ska hantera.
+  * [Administrera vilka RIV-tjänster](RivShsServiceAdministration) som ska mappas till vilken SHS-tjänst.
 
 I HawtIO-konsollen kan man också:
   * Se loggar
   * Övervaka hälsa och performance över integrationsmodulerna.
 
 
-Se [konfigurationsbeskrivningen](AxelKonfiguration#Http_Endpoints.md) för att se hur man når dessa administrationsgränssnitt (kallade WebConsole).
+Se [konfigurationsbeskrivningen](AxelKonfiguration#Http_Endpoints) för att se hur man når dessa administrationsgränssnitt (kallade WebConsole).
 
 ## SHS
 
@@ -37,4 +37,4 @@ Denna tjänst tar även hand om att översätta valda (inkommande) SHS-tjänstea
 
 Här kan man på lite lägre nivå studera Java-maskinens status, minne, trådar och alla installerade komponenter.
 
-Se vidare [Övervakningsbeskrivningen](AxelOvervakning.md) för mer information.
+Se vidare [Övervakningsbeskrivningen](AxelOvervakning) för mer information.

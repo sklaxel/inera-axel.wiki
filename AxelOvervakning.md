@@ -1,8 +1,5 @@
 # Övervakning
 
-## Innehåll
-
-
 ## JMX
 
 JMX är java-världens standard vad gäller hälso- och driftsövervakning.
@@ -44,11 +41,10 @@ I Axel finns en health MBean implementerad enligt [specifikationen](http://hawt.
 
 ## Loggar
 
-Systemloggar och transakationsloggar beskrivs separat i [detta dokument](AxelLoggning.md).
+Systemloggar och transakationsloggar beskrivs separat i [detta dokument](AxelLoggning).
 
 ## PingForConfiguration
 
-_PingForConfiguration_ är en tjänst definierad inom ramen för RIV.
 Alla applikationer ska i övervakningssyfte kunna svara på frågan om alla
 funktioner inom applikationen fungerar eller om driftstörning råder, samt konfiguration och versionsnr.
 
@@ -58,7 +54,7 @@ Axel implementerar för närvarande version 1.0 av PingForConfiguration tjänste
 
 Axel tillhandahåller några tjänster av olika typ t.ex. SHS, SOAP, REST, samt använder i sin tur andra tjänster för att fungera.
 
-Systemsamverkan kan hittas under rubriken [Arkitektur](ArkitekturAxel.md) för Axel och de olika komponenterna.
+Systemsamverkan kan hittas under rubriken [Arkitektur](ArkitekturAxel) för Axel och de olika komponenterna.
 
 Här listas de viktigaste externa tjänster som tillhandahålls vars mätvärden kan vara intressanta.
 
@@ -182,7 +178,7 @@ Kritiska Camel integrationsflöden:
 | direct:sendAsynchRemote | org.apache.camel:context={host}/shs-receiveservice,type=routes,name="direct:sendAsynchRemote" |                 |
 | activemq:queue:axel.shs.in | org.apache.camel:context={host}/shs-receiveservice,type=routes,name="activemq:queue:axel.shs.in" | Den asynkrona meddelandehanteringen plockar upp meddelanden från kön och processar dom i det här steget. |
 
-Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-receiveservice.md)
+Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-receiveservice)
 
 ##### shs-deliveryservice
 
@@ -195,7 +191,7 @@ Kritiska Camel integrationsflöden:
 | direct:listMessages | org.apache.camel:context={host}/shs-deliveryservice,type=routes,name="direct:listMessages" | Hanteringen av listning av meddelanden. |
 | direct:ackMessage | org.apache.camel:context={host}/shs-deliveryservice,type=routes,name="direct:ackMessage" | Hanteringen av ackning av meddelanden. |
 
-Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-deliveryservice.md)
+Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-deliveryservice)
 
 ##### shs-scheduler
 
@@ -212,7 +208,7 @@ Kritiska Camel integrationsflöden:
 
 
 
-Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-scheduler.md)
+Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-scheduler)
 
 #### RIV/SHS Bridge
 
@@ -223,4 +219,4 @@ Kritiska Camel integrationsflöden:
 |riv2shs   | org.apache.camel:context={host}/riv-shs,type=routes,name="riv2shs"| Tar emot RIV-anrop för konvertering till SHS |
 |shs2riv   | org.apache.camel:context={host}/riv-shs,type=routes,name="shs2riv"| Tar emot SHS-anrop för konvertering till RIV |
 
-Se beskrivningen av [denna komponent](RivShsImplementationsVy#riv-shs-bridge.md)
+Se beskrivningen av [denna komponent](RivShsImplementationsVy#riv-shs-bridge)

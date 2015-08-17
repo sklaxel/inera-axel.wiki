@@ -1,5 +1,3 @@
-
-
 # RIV/SHS Administration
 
 Uppläggning av nya RIV/SHS-tjänstemappningar görs lättast via admin-web-gränssnittet.
@@ -15,9 +13,9 @@ När man kör denna komponent som en WAR-fil i t.ex. Tomcat och vill kunna köra
 
 Lista med aktuella mappningar:
 
-![http://wiki.inera-axel.googlecode.com/git/images/screenshot-rivshs-list.png](http://wiki.inera-axel.googlecode.com/git/images/screenshot-rivshs-list.png)
+![images/screenshot-rivshs-list.png](images/screenshot-rivshs-list.png)
 
 
 Redigera en RIV/SHS-mappning:
-![http://wiki.inera-axel.googlecode.com/git/images/screenshot-rivshs-edit.png](http://wiki.inera-axel.googlecode.com/git/images/screenshot-rivshs-edit.png)
+![images/screenshot-rivshs-edit.png](images/screenshot-rivshs-edit.png)
 

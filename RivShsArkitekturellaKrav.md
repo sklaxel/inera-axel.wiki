@@ -1,6 +1,6 @@
 ## Övergripande arkitekturella krav
 
-Övergripande krav på implementationen specificeras i [detta dokument](AxelArkitekturellaKrav.md).
+Övergripande krav på implementationen specificeras i [detta dokument](AxelArkitekturellaKrav).
 
 ## RIV/SHS
 

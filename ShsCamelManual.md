@@ -1,10 +1,8 @@
-
-
 # Introduktion
 
-[shs-camel](ShsImplementationsVy#shs-camel.md) finns till för att göra asynkrona SHS-integrationer och _[pluginer](ShsImplementationsVy#shs-router.md)_ som svarar på synkrona SHS-anrop lite enklare m.h.a. Camel.
+[shs-camel](ShsImplementationsVy#shs-camel) finns till för att göra asynkrona SHS-integrationer och _[pluginer](ShsImplementationsVy#shs-router)_ som svarar på synkrona SHS-anrop lite enklare m.h.a. Camel.
 
-Dessa konverterare och protokolladaptrar bygger vidare på [shs-protocol](ShsImplementationsVy#shs-protocol.md)-klasserna.
+Dessa konverterare och protokolladaptrar bygger vidare på [shs-protocol](ShsImplementationsVy#shs-protocol)-klasserna.
 
 **Obs** Denna version beskriver en tidig version som inte riktigt motsvarar det som är planerat, men beskriver hur en camel-integration/plugin med Axels SHS Camel komponent fungerar med v1.0.0.
 
@@ -39,8 +37,8 @@ I huvudsak finns i dagsläget dessa klasser som kan användas i ett camel contex
 | DefaultCamelToShsMessageProcessor | Konverterar från ett camel-exchange till ett SHS-meddelande |
 | DefaultShsMessageToCamelProcessor | Konverterar från ett SHS-meddelande till ett camel-exchange |
 | ShsMessageToDataParListProcessor | Konverterar från ett SHS-meddelande till ett camel-exchange |
-| ShsMessageTypeConverter | En [camel-typeconverter](https://camel.apache.org/type-converter.html) som konverterar ett [ShsMessage](ShsImplementationsVy#shs-protocol.md)-objekt till/från strömmar, filer, byte arrays|
-| XmlConverter | En camel-typeconverter som konverterar ett SHS [XML](ShsImplementationsVy#shs-protocol.md)-objekt till/från strömmar, filer, byte arrays|
+| ShsMessageTypeConverter | En [camel-typeconverter](https://camel.apache.org/type-converter.html) som konverterar ett [ShsMessage](ShsImplementationsVy#shs-protocol)-objekt till/från strömmar, filer, byte arrays|
+| XmlConverter | En camel-typeconverter som konverterar ett SHS [XML](ShsImplementationsVy#shs-protocol)-objekt till/från strömmar, filer, byte arrays|
 
 # Headers
 
@@ -156,6 +154,6 @@ Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-
 </blueprint>
 ```
 
-Just denna Blueprint XML-snutt kan läggas i en egen fil i [deploy-katalog](AxelKarafManual#Konfigurera.md), eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
+Just denna Blueprint XML-snutt kan läggas i en egen fil i [deploy-katalog](AxelKarafManual#Konfigurera), eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
 
-För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [SHS-brokerns deploy-katalog](AxelTomcat#Konfigurera.md) eller läggas in i en annan WAR-fil som innehåller annan logik.
+För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [SHS-brokerns deploy-katalog](AxelTomcat#Konfigurera) eller läggas in i en annan WAR-fil som innehåller annan logik.

@@ -1,8 +1,6 @@
-
-
 # Introduktion
 
-[shs-cmdline](ShsImplementationsVy#shs-cmdline.md) är en komponent som ingår i Axels SHS och kan laddas ner och användas separat för integration med en SHS-server. Den använder det specificerade SHS-protokollet, så den ska kunna användas mot olika implementationer av SHS-servrar.
+[shs-cmdline](ShsImplementationsVy#shs-cmdline) är en komponent som ingår i Axels SHS och kan laddas ner och användas separat för integration med en SHS-server. Den använder det specificerade SHS-protokollet, så den ska kunna användas mot olika implementationer av SHS-servrar.
 
 Den byggs med, och paketeras, med namnet _shs-cmdline-{version}.tar.gz_ men paketeras också med i Karaf-versionen av Axel.
 
@@ -21,7 +19,7 @@ lib/bin/shs-cmdline.jar<br>
 
 Med motsvarande struktur i Karaf-paketeringen.
 
-Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [här](AxelKonfiguration#shs-cmdline.properties.md)
+Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [här](AxelKonfiguration#shs-cmdline.properties)
 
 # Användning
 

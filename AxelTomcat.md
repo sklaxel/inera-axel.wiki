@@ -2,7 +2,7 @@
 
 ## Förberedelser
 
-Se under rubriken Förbedelser i AxelInstallation.
+Se under rubriken Förbedelser i [AxelInstallation](AxelInstallation).
 
 ## Manuell installation:
 
@@ -23,13 +23,13 @@ Klar!
 
 ## Konfigurera
 
-Konfigurationsparametrar beskrivs generellt i detta [dokument](AxelKonfiguration.md).
+Konfigurationsparametrar beskrivs generellt i detta [dokument](AxelKonfiguration).
 
 För Tomcat gäller:
 
   * Konfigurationsfilerna ligger i `${axel.home}/etc`
   * Vissa integrationskomponenter ligger i `${axel.home}/deploy`
-  * Alla properties kan ligga i samma fil, men de kan också ligga i samma filstruktur som beskrivs [här](AxelKonfiguration.md).
+  * Alla properties kan ligga i samma fil, men de kan också ligga i samma filstruktur som beskrivs [här](AxelKonfiguration).
 
 
 `axel.home` **måste** sättas som en system property eller som en servlet context parameter, och är per default relativt webappens root-katalog.
@@ -49,7 +49,15 @@ export CATALINA_OPTS="-Daxel.home=file:/opt/axel/"
 
 ## Exempel på automatiserad installation från source
 
-Axel finns installerad i en testmiljö hos NMT. I denna miljö byggs och installeras Axel från source. De installationsskript som används i den miljön finns tillgängliga [här](http://wiki.inera-axel.googlecode.com/git/files/axel_install/)
+Axel finns installerad i en testmiljö hos NMT. I denna miljö byggs och installeras Axel från source. De installationsskript som används i den miljön finns tillgängliga här:
+
+[files/axel\_install/axel\_deploy.sh](files/axel_install/axel_deploy.sh)
+
+[files/axel\_install/init\_databases.sh](files/axel_install/init_databases.sh)
+
+[files/axel\_install/install\_axel\_dependencies.sh](files/axel_install/install_axel_dependencies.sh)
+
+[files/axel\_install/settings.sh](files/axel_install/settings.sh)
 
 ## Beskrivning av Axels war paketering
 
@@ -75,7 +83,7 @@ Innehåller information och konfigurationsfiler för Mongodatabasen och Axels LD
 
 #### /docs/mongo
 
-  * `README.md` - README fil som beskriver hur man använder filerna i katalogen
+  * `README` - README fil som beskriver hur man använder filerna i katalogen
   * `createIndexes.js` - Skript för att skapa upp index i Axels mongodatabas
   * `createIndexes.sh` - Körbart skript som exekverar `createIndexes.js` i utpekad Mongodatabas
 

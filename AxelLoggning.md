@@ -28,7 +28,7 @@ Felaktiga transaktioner hanteras separat (i samma databas).
 
 Det finns (snart) även en arkiveringsfunktion som rensar meddelanden efter olika regler och schemaläggningar.
 
-Se vidare beskrivningen av [meddelandedatabasen](ShsImplementationsVy#Meddelandedatabas.md).
+Se vidare beskrivningen av [meddelandedatabasen](ShsImplementationsVy#Meddelandedatabas).
 
 ### RIV/SHS-brygga
 

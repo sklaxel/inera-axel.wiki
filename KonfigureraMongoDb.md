@@ -8,11 +8,11 @@ Mongo databasen rekommenderas att
 
 ### Databas struktur
 
-Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [Axel databasen](ShsImplementationsVy#Databaser.md).
+Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [Axel databasen](ShsImplementationsVy#Databaser).
 
 ### Kopplingen mellan applikation och Mongo databasen
 
-För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [här](AxelKonfiguration#se.inera.axel.mongodb.cfg.md).
+För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [här](AxelKonfiguration#se.inera.axel.mongodb.cfg).
 
 
 ### Indexer

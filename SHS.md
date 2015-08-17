@@ -1,7 +1,5 @@
 # SHS
 
-
-
 ## Syfte
 
 SHS (Spridnings- och Hämtningssystem) är ett koncept för säkert och pålitligt utbyte av information mellan offentliga organisationer.

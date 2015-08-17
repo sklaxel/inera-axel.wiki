@@ -1,8 +1,9 @@
 # Backup
+
 ## Systemkonfigurationsfiler
 Systemkonfigurationsfilerna bör hållas uppdaterade och backupade i ett provisioneringssystem såsom Puppet eller liknande.
 
-Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [anpassas för SHS/RIV-konverteringen i en Tomcat-installation](RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat.md).
+Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [anpassas för SHS/RIV-konverteringen i en Tomcat-installation](RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat).
 
 
 ## Databaser

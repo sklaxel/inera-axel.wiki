@@ -18,5 +18,5 @@ MongoDB kan dock behöva lite [“compact”](http://docs.mongodb.org/manual/ref
 
 Läs mer här:
 
-  * [Backup](AxelBackup.md)
-  * [shs-scheduler](ShsImplementationsVy#shs-scheduler.md)
+  * [Backup](AxelBackup)
+  * [shs-scheduler](ShsImplementationsVy#shs-scheduler)

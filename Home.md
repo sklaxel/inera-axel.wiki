@@ -19,6 +19,7 @@ proprietära ESB-lösningar med SHS-nätverket, samt en kommunikations-länk mel
 # Kom igång
 
 För att snabbt komma igång rekommenderas att:
-  1. Gå till AxelInstallation och köra.
-  1. Läsa ArkitekturAxel om man vill veta vad som hände.
-  1. Läsa lite i [driftinstruktionerna](DriftAxel.md) för att hitta loggarna o.dyl.
+
+  1. Gå till [AxelInstallation](AxelInstallation) och köra.
+  1. Läsa [ArkitekturAxel](ArkitekturAxel) om man vill veta vad som hände.
+  1. Läsa lite i [driftinstruktionerna](DriftAxel) för att hitta loggarna o.dyl.

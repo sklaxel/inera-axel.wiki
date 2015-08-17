@@ -1,9 +1,8 @@
 # RIV/SHS Bryggan
 
-
 ## Syfte
 
-Eftersom [[RIV](RIV.md)] och [[SHS](SHS.md)] är två olika specifikationer på hur e-tjänster ska levereras och utnyttjas mellan olika organisationer så behövs en bryggningsfunktion mellan dessa standarder då ett behov har uppstått att vissa SHS-anslutna myndigheter behöver kommunicera med vårdgivande RIV-anslutna aktörer.
+Eftersom [[RIV](RIV)] och [[SHS](SHS)] är två olika specifikationer på hur e-tjänster ska levereras och utnyttjas mellan olika organisationer så behövs en bryggningsfunktion mellan dessa standarder då ett behov har uppstått att vissa SHS-anslutna myndigheter behöver kommunicera med vårdgivande RIV-anslutna aktörer.
 
 
 ## Funktion
@@ -15,4 +14,4 @@ Eftersom [[RIV](RIV.md)] och [[SHS](SHS.md)] är två olika specifikationer på 
 
 ## Implementation
 
-Se ArkitekturRivShsBryggan
+Se [ArkitekturRivShsBryggan](ArkitekturRivShsBryggan)

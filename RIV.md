@@ -1,7 +1,5 @@
 # RIV
 
-
-
 ## Syfte
 
 RIV är _Regler för Interoperabilitet inom Vården_: http://www.cehis.se/arkitektur_regelverk/.
@@ -11,7 +9,7 @@ Denna har tagits fram av _CeHis_: http://www.cehis.se, Center för eHälsa i sam
 
 ## Funktion
 
-Den tekniska anvisningarna har mynnat ut i ett antal specifikation som kan hittas på http://code.google.com/p/rivta/.
+Den tekniska anvisningarna har mynnat ut i ett antal specifikation som kan hittas på https://bitbucket.org/rivta-domains/.
 Det är alltså specifikationer för hur tjänster och tjänsteanrop ser ut.
 
 
@@ -21,4 +19,4 @@ I samband med det så har en tjänsteplattform (NTP) tagits fram som ska fungera
 för tjänstekonsumenter så att inte varje enskild tjänstenyttjare måste håller reda på vem som erbjuder
 en viss tjänst och var den finns.
 
-Denna plattform finns att hitta på http://code.google.com/p/skltp/
+Denna plattform finns att hitta på https://github.com/skltp/.

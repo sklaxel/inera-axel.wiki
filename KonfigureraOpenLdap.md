@@ -10,7 +10,7 @@ För Axels del gäller att man kan konfigurera en lokal LDAP-katalog om man vill
 
 Man kan konfigurera upp till 3 olika LDAP-servrar med olika URL:ar till respektive läs/skriv-areor, men default är att bara den nationella katalogen konfigureras.
 
-Läs även i [implementationsdokumentationen](ShsImplementationsVy#shs-directory-ldap.md).
+Läs även i [implementationsdokumentationen](ShsImplementationsVy#shs-directory-ldap).
 
 ### Konfigurera Lokal LDAP för SHS
 

@@ -1,7 +1,5 @@
 # Generera SSL certifikat för test
 
-
-
 ## Generera ett eget CA certifikat (Certificate Authority)
 
 ```
@@ -65,5 +63,5 @@ openssl s_client -CAfile ca.pem -cert axel-test-client.pem -showcerts -connect l
 
 ## Referenser
 
-http://www.tc.umn.edu/~brams006/selfsign.html
-<br><a href='http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/'>http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/</a>
+  * [http://www.tc.umn.edu/~brams006/selfsign.html](http://www.tc.umn.edu/~brams006/selfsign.html)
+  * [http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/)

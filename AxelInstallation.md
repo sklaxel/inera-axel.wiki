@@ -1,11 +1,8 @@
-## Innehåll
-
-
 Det finns för närvarande ingen officiell release av Inera Axel, så man måste hämta ut källkoden och bygga releasen själv!
 
 ## Förberedelser
 
-Bestäm först den övergripande [deploymentkonfigurationen](AxelDeployment.md).
+Bestäm först den övergripande [deploymentkonfigurationen](AxelDeployment).
 Sedan behövs följande förberedas:
 
 ### Programvaror
@@ -67,15 +64,15 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 **Obs**, i dagsläget rekommenderas den Karaf-baserade distributionen då det är den som är mest vältestad.
 
   * Apache Karaf
-    * Se beskrivning för [Axel i Apache Karaf](AxelKarafManual.md) eller
-    * Använd den färdiga [Karaf-baserade distributionen](AxelKarafManual#Karaf-baserad_Axel-distribution.md)
+    * Se beskrivning för [Axel i Apache Karaf](AxelKarafManual) eller
+    * Använd den färdiga [Karaf-baserade distributionen](AxelKarafManual#Karaf-baserad_Axel-distribution)
   * Apache Tomcat
-    * Att köra [Axel i Apache Tomcat](AxelTomcat.md)
+    * Att köra [Axel i Apache Tomcat](AxelTomcat)
 
 ## Konfigurera
 
-Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [deploymentkonfiguration](AxelDeployment.md) och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [dokument](AxelKonfiguration.md).
+Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [deploymentkonfiguration](AxelDeployment) och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [dokument](AxelKonfiguration).
 
 Beskrivning av konfiguration för:
-  * [Karaf](AxelKarafManual#Konfigurera.md)
-  * [Tomcat](AxelTomcat#Konfigurera.md)
+  * [Karaf](AxelKarafManual#Konfigurera)
+  * [Tomcat](AxelTomcat#Konfigurera)

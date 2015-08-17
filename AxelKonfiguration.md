@@ -1,23 +1,20 @@
 # Konfiguration
 
-## Innehåll
-
-
 Hur man konfigurerar Axel skiljer sig för vilken container man valt att köra i, däremot kan man använda sig av samma fil- och propertynamn.
 
 Här är länkar som beskriver konfigurationen för:
-  * [Karaf](AxelKarafManual#Konfigurera.md)
-  * [Tomcat](AxelTomcat#Konfigurera.md)
+  * [Karaf](AxelKarafManual#Konfigurera)
+  * [Tomcat](AxelTomcat#Konfigurera)
 
 ## Konfiguration av FW och LB
 
 Beroende på deployment-konfiguration måste man konfigurera brandväggsregler och åtkomst till de olika tjänsterna, även mellan modulerna sinsemellan. Alla tjänster bör inte exponeras utåt, t.ex. det web-baserade managementkonsollerna eller den interna SHS-DS-tjänsten.
 
 Se dessa dokument för mer information om vilka kopplingar som kan vara aktuella:
-  * AxelDeployment
-  * AxelSystemSamverkan
-  * ShsSystemSamverkan
-  * RivShsSystemSamverkan
+  * [AxelDeployment](AxelDeployment)
+  * [AxelSystemSamverkan](AxelSystemSamverkan)
+  * [ShsSystemSamverkan](ShsSystemSamverkan)
+  * [RivShsSystemSamverkan](RivShsSystemSamverkan)
 
 ## Http Endpoints
 
@@ -38,7 +35,7 @@ Axel registrerar ett antal Http endpoints i den container som Axel är deployad 
 | **Http Endpoint** | **Beskrivning** | **Standardvärde Axel Karaf** | **Standardvärde Axel Tomcat** |
 |:------------------|:----------------|:------------------------------|:-------------------------------|
 | RIV/SHS RIV in endpoint | Den endpoint där Axel tar emot meddelanden i RIV format som ska vidarebefordras till en SHS mottagare. | `http://[server]:8181/axel/riv` | `http://[server]/[riv-shs-war-ctx-root]/riv` |
-| Axel RIV/SHS Bridge WebConsole | Administrationsgränssnittet för RIV/SHS bryggan. För mer information kring användandet se [här](RivShsServiceAdministration.md). |  `http://[server]:8181/axel/admin` | `http://[server]/[riv-shs-war-ctx-root]/` |
+| Axel RIV/SHS Bridge WebConsole | Administrationsgränssnittet för RIV/SHS bryggan. För mer information kring användandet se [här](RivShsServiceAdministration). |  `http://[server]:8181/axel/admin` | `http://[server]/[riv-shs-war-ctx-root]/` |
 
 ### RIV/SSEK Bridge
 
@@ -225,4 +222,4 @@ Inställningar för SHS kommandoradsklienten.
 
 ## Integrationskomponenter
 
-En del tycker att själva integrationskomponenterna är _konfiguration_, de borde istället läsa detta [dokument](AxelIntegrationsUtveckling.md).
+En del tycker att själva integrationskomponenterna är _konfiguration_, de borde istället läsa detta [dokument](AxelIntegrationsUtveckling).
