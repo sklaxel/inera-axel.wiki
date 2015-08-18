@@ -2,7 +2,7 @@
 
 SHS-brokerns meddelande-databas med transaktioner har ett tillhörande admingränssnitt där man kan lista, söka och se status och detaljer för enskilda meddelanden.
 
-Beskrivningen av databasens implementation återfinns [här](ShsImplementationsVy#Meddelandedatabas).
+Beskrivningen av databasens implementation återfinns [här](ShsImplementationsVy#meddelandedatabas).
 
 ## Lista
 

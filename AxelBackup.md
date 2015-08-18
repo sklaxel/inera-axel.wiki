@@ -3,7 +3,7 @@
 ## Systemkonfigurationsfiler
 Systemkonfigurationsfilerna bör hållas uppdaterade och backupade i ett provisioneringssystem såsom Puppet eller liknande.
 
-Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [anpassas för SHS/RIV-konverteringen i en Tomcat-installation](RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat).
+Detta gäller även den lilla konfiguration av mappningsinformation som kan/måste [anpassas för SHS/RIV-konverteringen i en Tomcat-installation](RivShsServiceAdministration#statisk-konfiguration-i-tomcat).
 
 
 ## Databaser
@@ -22,5 +22,5 @@ Den nationella LDAP-katalogen hanteras av annan part och den, eventuella, lokala
 
 Läs mer under:
 
-  * [SHS Databaser](ShsImplementationsVy#Databaser)
-  * [RIV/SHS Databas](RivShsImplementationsVy#Databaser)
+  * [SHS Databaser](ShsImplementationsVy#databaser)
+  * [RIV/SHS Databas](RivShsImplementationsVy#databaser)

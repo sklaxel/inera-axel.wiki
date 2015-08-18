@@ -11,7 +11,7 @@ I HawtIO-konsollen kan man också:
   * Övervaka hälsa och performance över integrationsmodulerna.
 
 
-Se [konfigurationsbeskrivningen](AxelKonfiguration#Http_Endpoints) för att se hur man når dessa administrationsgränssnitt (kallade WebConsole).
+Se [konfigurationsbeskrivningen](AxelKonfiguration#http-endpoints) för att se hur man når dessa administrationsgränssnitt (kallade WebConsole).
 
 ## SHS
 

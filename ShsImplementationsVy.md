@@ -67,7 +67,7 @@ Syftet är bland annat att begränsa storleken på databasen, rensa bort meddela
 
 Jobben är schedulerade m.h.a quartz i ett camel-context i denna komponent. Dessa jobb anropar sedan tjänster i shs messagelog-komponenten.
 
-Se även [konfigurationsfilen](AxelKonfiguration#se.inera.axel.shs.broker.cfg) och [övervakningspunkterna](AxelOvervakning#shs-scheduler) för denna komponent.
+Se även [konfigurationsfilen](AxelKonfiguration#seineraaxelshsbrokercfg) och [övervakningspunkterna](AxelOvervakning#shs-scheduler) för denna komponent.
 
 
 ## shs-cmdline

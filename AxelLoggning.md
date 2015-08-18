@@ -15,7 +15,7 @@ Defaultinställningarna:
 
 Det finns tankar på att införa [MDC- och/eller NDC](http://wiki.apache.org/logging-log4j/NDCvsMDC)-loggning baserat på process-steg och transaktionsid för att kunna följa flöden i systemloggarna, men ingenting är infört än.
 
-Fel från alla subsystem loggas på ERROR-nivån och WARN-nivån bereonde på hur allvarligt felet är.
+Fel från alla subsystem loggas på ERROR-nivån och WARN-nivån beroende på hur allvarligt felet är.
 
 ## Transaktionsloggar
 
@@ -28,7 +28,7 @@ Felaktiga transaktioner hanteras separat (i samma databas).
 
 Det finns (snart) även en arkiveringsfunktion som rensar meddelanden efter olika regler och schemaläggningar.
 
-Se vidare beskrivningen av [meddelandedatabasen](ShsImplementationsVy#Meddelandedatabas).
+Se vidare beskrivningen av [meddelandedatabasen](ShsImplementationsVy#meddelandedatabas).
 
 ### RIV/SHS-brygga
 

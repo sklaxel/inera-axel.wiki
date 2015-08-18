@@ -15,12 +15,12 @@ Axel är speciellt anpassad för att användas tillsammans med en [Karaf](http:/
 > > `mvn:se.inera.axel.karaf/features/1.0-SNAPSHOT/xml/features` sist i `featuresRepositories`.
 
   1. döp om etc/jre.properties.cxf till etc/jre.properties
-  1. Konfigurera, se [nedan](AxelKarafManual#Konfigurera)
+  1. Konfigurera, se [nedan](AxelKarafManual#konfigurera)
   1. Starta sedan med:
 ```
 $ apache-karaf-2.3.3/bin/karaf start
 ```
-  1. Installera någon av [features](AxelKarafManual#Features) som beskrivs i feature-filen.
+  1. Installera någon av [features](AxelKarafManual#features) som beskrivs i feature-filen.
 ```
 axel> features:install shs-riv
 ```
@@ -38,12 +38,12 @@ Det enklaste sättet att installera en Axel-server är att använda den redan f�
 ```
 $ tar xvfz axel-1.0-SNAPSHOT.tar.gz -C /opt
 ```
-  1. Konfigurera, se [nedan](AxelKarafManual#Konfigurera)
+  1. Konfigurera, se [nedan](AxelKarafManual#konfigurera)
   1. Starta sedan med:
 ```
 $ /opt/axel-1.0-SNAPSHOT/bin/axel start
 ```
-  1. Några [features](AxelKarafManual#Features) är redan installerade och startade.
+  1. Några [features](AxelKarafManual#features) är redan installerade och startade.
 
 ## Features
 Exempel på några KarafFeatures som utgör funktionerna i Axel.

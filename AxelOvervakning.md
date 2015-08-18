@@ -148,6 +148,7 @@ Camel integrationsflöden har följande format på MBean namn:
 
 Alla Camel routes har bl.a. följande JMX-attribut som kan vara värda att
 övervaka:
+
 | **Attribut** | **Beskrivning** |
 |:-------------|:----------------|
 | ExchangesCompleted  | En räknare som bäst används till att beräkna antal meddelande per tidsenhet |
@@ -214,6 +215,7 @@ Se beskrivningen av [denna komponent](ShsImplementationsVy#shs-scheduler)
 
 ##### riv-shs
 Kritiska Camel integrationsflöden:
+
 | **Namn** | **MBean** | **Beskrivning** |
 |:---------|:----------|:----------------|
 |riv2shs   | org.apache.camel:context={host}/riv-shs,type=routes,name="riv2shs"| Tar emot RIV-anrop för konvertering till SHS |

@@ -65,7 +65,7 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 
   * Apache Karaf
     * Se beskrivning för [Axel i Apache Karaf](AxelKarafManual) eller
-    * Använd den färdiga [Karaf-baserade distributionen](AxelKarafManual#Karaf-baserad_Axel-distribution)
+    * Använd den färdiga [Karaf-baserade distributionen](AxelKarafManual#karaf-baserad-axel-distribution)
   * Apache Tomcat
     * Att köra [Axel i Apache Tomcat](AxelTomcat)
 
@@ -74,5 +74,5 @@ Förutom att alla komponenter nu finns i det lokala maven-repot så är några f
 Konfigurering av servern skiljer sig naturligtvis åt beroende på container, vilken [deploymentkonfiguration](AxelDeployment) och vilka komponenter man använder men konfigurationsparametrar beskrivs generellt i detta [dokument](AxelKonfiguration).
 
 Beskrivning av konfiguration för:
-  * [Karaf](AxelKarafManual#Konfigurera)
-  * [Tomcat](AxelTomcat#Konfigurera)
+  * [Karaf](AxelKarafManual#konfigurera)
+  * [Tomcat](AxelTomcat#konfigurera)

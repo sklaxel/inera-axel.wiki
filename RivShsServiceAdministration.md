@@ -8,7 +8,7 @@ Där lägger man upp:
   * HTTP-endpoint för RIV-tjänst
 
 **Obs**
-När man kör denna komponent som en WAR-fil i t.ex. Tomcat och vill kunna köra SHS till RIV-mappning så måste man  för tillfället lägga in shs [produktid i en konfigurationsfil](RivShsServiceAdministration#Statisk_konfiguration_i_Tomcat) i SHS-servern för att den ska kunna hitta denna komponenent. I Apache Karaf hittar dessa komponenter varandra automatiskt.
+När man kör denna komponent som en WAR-fil i t.ex. Tomcat och vill kunna köra SHS till RIV-mappning så måste man  för tillfället lägga in shs [produktid i en konfigurationsfil](RivShsServiceAdministration#statisk-konfiguration-i-tomcat) i SHS-servern för att den ska kunna hitta denna komponenent. I Apache Karaf hittar dessa komponenter varandra automatiskt.
 
 ## Lista
 

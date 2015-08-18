@@ -11,10 +11,10 @@ Axel har några möjligheter att lägga till egna anpassade integrationskomponen
   * Apache Karaf
     1. OSGi-bundles
     1. WAR-filer
-    1. Deploya [Spring- eller OSGi Blueprint-filer](ShsCamelManual#synkron_plugin) i Karafs [deploy-katalog](AxelKarafManual#Konfigurera)
+    1. Deploya [Spring- eller OSGi Blueprint-filer](ShsCamelManual#synkron-plugin) i Karafs [deploy-katalog](AxelKarafManual#konfigurera)
   * Apache Tomcat
     1. WAR-filer
-    1. Deploya Spring-filer i SHS-brokerns [deploy-katalog](AxelTomcat#Konfigurera).
+    1. Deploya Spring-filer i SHS-brokerns [deploy-katalog](AxelTomcat#konfigurera).
   * Utnyttja annan applikationsservers/containers möjligheter för att installera och köra komponenter.
 
 ## Synkron SHS Plugin / Responder

@@ -3,8 +3,8 @@
 Hur man konfigurerar Axel skiljer sig för vilken container man valt att köra i, däremot kan man använda sig av samma fil- och propertynamn.
 
 Här är länkar som beskriver konfigurationen för:
-  * [Karaf](AxelKarafManual#Konfigurera)
-  * [Tomcat](AxelTomcat#Konfigurera)
+  * [Karaf](AxelKarafManual#konfigurera)
+  * [Tomcat](AxelTomcat#konfigurera)
 
 ## Konfiguration av FW och LB
 

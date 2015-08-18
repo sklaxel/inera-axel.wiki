@@ -154,6 +154,6 @@ Ett exempel på en synkron adapter som tar emot ett SHS-meddelande på en camel-
 </blueprint>
 ```
 
-Just denna Blueprint XML-snutt kan läggas i en egen fil i [deploy-katalog](AxelKarafManual#Konfigurera), eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
+Just denna Blueprint XML-snutt kan läggas i en egen fil i [deploy-katalog](AxelKarafManual#konfigurera), eller läggas in i en annan OSGi-bundle tillsammans med annan logik.
 
-För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [SHS-brokerns deploy-katalog](AxelTomcat#Konfigurera) eller läggas in i en annan WAR-fil som innehåller annan logik.
+För att köra denna plugin i Apache Tomcat måste den anpassas till Spring-xml och sedan läggas in i [SHS-brokerns deploy-katalog](AxelTomcat#konfigurera) eller läggas in i en annan WAR-fil som innehåller annan logik.

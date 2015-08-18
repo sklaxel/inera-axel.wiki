@@ -19,7 +19,7 @@ lib/bin/shs-cmdline.jar<br>
 
 Med motsvarande struktur i Karaf-paketeringen.
 
-Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [här](AxelKonfiguration#shs-cmdline.properties)
+Klienten konfigureras med property-filer i etc-katalogen och beskrivs närmare [här](AxelKonfiguration#shs-cmdlineproperties)
 
 # Användning
 

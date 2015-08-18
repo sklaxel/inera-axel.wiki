@@ -8,11 +8,11 @@ Mongo databasen rekommenderas att
 
 ### Databas struktur
 
-Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [Axel databasen](ShsImplementationsVy#Databaser).
+Axel skapar ett antal collections i Mongo databasen. Se beskrivning för [Axel databasen](ShsImplementationsVy#databaser).
 
 ### Kopplingen mellan applikation och Mongo databasen
 
-För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [här](AxelKonfiguration#se.inera.axel.mongodb.cfg).
+För beskrivningen av konfiguration av koppling mellan Axel applikationen och Mongo databasen se [här](AxelKonfiguration#seineraaxelmongodbcfg).
 
 
 ### Indexer
@@ -83,4 +83,4 @@ Dessutom finns parametern waitQueueTimeoutMS som anger hur länge en tråd ska m
 För URI parameter dokumentation se [här](http://docs.mongodb.org/manual/reference/connection-string/).
 För Mongo Java driver dokumentation se [här](http://api.mongodb.org/java/current/).
 
-Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [se.inera.axel.mongodb.cfg](http://code.google.com/p/inera-axel/wiki/AxelKonfiguration#se.inera.axel.mongodb.cfg).
+Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [se.inera.axel.mongodb.cfg](http://code.google.com/p/inera-axel/wiki/AxelKonfiguration#seineraaxelmongodbcfg).
