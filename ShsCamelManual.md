@@ -26,7 +26,7 @@ För att använda dessa komponenter behövs:
 
 # Javadoc
 
-Javadocen till denna komponent hittas [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html)
+Javadocen till denna komponent hittas [här](http://sklaxel.github.io/inera-axel/javadoc/shs-camel/index.html)
 
 # Processorer
 

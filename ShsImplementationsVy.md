@@ -87,7 +87,7 @@ Med dessa blir det lättare att göra mer direkta SHS-integrationer i Camel som 
 
 Se [utvecklarhandledningen](ShsCamelManual) för denna modul.
 
-Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html)
+Javadocen finns [här](http://sklaxel.github.io/inera-axel/javadoc/shs-camel/index.html)
 
 **Obs** Denna version är en tidig version som inte riktigt motsvarar det som är planerat.
 
@@ -98,7 +98,7 @@ Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-cam
 
 Innehåller XML- och MIME-strukturer som motsvarar SHS1.2-formatet, samt marshallers, konverterare, exceptions och andra bas-funktioner som används av alla andra SHS-komponenter för att kunna kommunicera med SHS-protokollet.
 
-Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html)
+Javadocen finns [här](http://sklaxel.github.io/inera-axel/javadoc/shs-protocol/index.html)
 
 ![images/shs-protocol.png](images/shs-protocol.png)
 
@@ -106,7 +106,7 @@ Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-pro
 
 Denna modul innhåller API för de funktioner och tjänster som används av SHS-brokerns [#shs-receiveservice](#shs-receiveservice) och [#shs-deliveryservice](#shs-deliveryservice) för att implementera logiken i SHS 1.2-implementationen.
 
-Javadocen finns [här](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html)
+Javadocen finns [här](http://sklaxel.github.io/inera-axel/javadoc/shs-broker-api/index.html)
 
 ![images/shs-broker-api-services.png](images/shs-broker-api-services.png)
 

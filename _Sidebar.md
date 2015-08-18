@@ -36,9 +36,9 @@
       * [Deploymentvy](RivShsDeploymentVy)
     * [RIV/SSEK Bryggan](ArkitekturRivSsekBryggan)
   * JavaDoc
-    * [shs-camel](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-camel/index.html)
-    * [shs-protocol](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html)
-    * [shs-broker-api](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html)
+    * [shs-camel](http://sklaxel.github.io/inera-axel/javadoc/shs-camel/index.html)
+    * [shs-protocol](http://sklaxel.github.io/inera-axel/javadoc/shs-protocol/index.html)
+    * [shs-broker-api](http://sklaxel.github.io/inera-axel/javadoc/shs-broker-api/index.html)
   * [Utveckling](AxelUtveckling)
     * [Releasehantering](AxelReleasehantering)
   * Tips

@@ -3,7 +3,7 @@
 ## SHS Protocol
 Innehåller klasser som utgör SHS Mime- och XML-protokoll, samt konverteringsrutiner till och från object, strängar och strömmar.
 
-Länk till [JavaDoc](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-protocol/index.html)
+Länk till [JavaDoc](http://sklaxel.github.io/inera-axel/javadoc/shs-protocol/index.html)
 
 ![images/shs-protocol.png](images/shs-protocol.png)
 
@@ -12,7 +12,7 @@ Länk till [JavaDoc](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-proto
 
 Innehåller tjänster som brokern använder internt, plugins samt administrationtjänster som används av administrationkonsoll.
 
-Länk till [JavaDoc](http://wiki.inera-axel.googlecode.com/git/javadoc/shs-broker-api/index.html)
+Länk till [JavaDoc](http://sklaxel.github.io/inera-axel/javadoc/shs-broker-api/index.html)
 
 
 ![images/shs-broker-api.png](images/shs-broker-api.png)
