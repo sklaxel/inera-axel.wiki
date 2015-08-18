@@ -22,4 +22,4 @@ Ldap-servern måste vara LDAPv3-kompatibel och prepareras med
 
 Schema och exempel ldif-fil ligger här:
 
-https://code.google.com/p/inera-axel/source/browse/docs/src/main/resources/ldap
+https://github.com/sklaxel/inera-axel/tree/master/docs/src/main/resources/ldap

@@ -22,5 +22,5 @@ Den nationella LDAP-katalogen hanteras av annan part och den, eventuella, lokala
 
 Läs mer under:
 
-  * [SHS Databaser](https://code.google.com/p/inera-axel/wiki/ShsImplementationsVy#Databaser)
-  * [RIV/SHS Databas](https://code.google.com/p/inera-axel/wiki/RivShsImplementationsVy#Databaser)
+  * [SHS Databaser](ShsImplementationsVy#Databaser)
+  * [RIV/SHS Databas](RivShsImplementationsVy#Databaser)

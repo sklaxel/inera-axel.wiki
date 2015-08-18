@@ -23,7 +23,7 @@ Mongo databasen måste prepareras med
 
 Index initialiseringsskript ligger här:
 
-  * https://code.google.com/p/inera-axel/source/browse/docs/src/main/resources/mongo
+  * https://github.com/sklaxel/inera-axel/tree/master/docs/src/main/resources/mongo
 
 Den skapar följande indexer:
 

@@ -32,7 +32,7 @@ Exempel:
 
 När ett RIV-formatterat SOAP-anrop anländer till bryggan från NTP:
 
-  1. Mappa SOAPAction (RIV namespace) till ett SHS produktid via mappningstabellen. Se [exempel](https://code.google.com/p/inera-axel/wiki/RivShsExempel).
+  1. Mappa SOAPAction (RIV namespace) till ett SHS produktid via mappningstabellen. Se [exempel](RivShsExempel).
   1. Mappa riv:LogicalAddress eller addr:To till SHS To-adress.
   1. Mappa innehållet i SOAPBody (Tjänstekontraktet) till en SHS datapart och
   1. Konvertera till ett SHS-meddelande och skicka till SHS brokern som en synkron request.
