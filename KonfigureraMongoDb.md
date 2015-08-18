@@ -83,4 +83,4 @@ Dessutom finns parametern waitQueueTimeoutMS som anger hur länge en tråd ska m
 För URI parameter dokumentation se [här](http://docs.mongodb.org/manual/reference/connection-string/).
 För Mongo Java driver dokumentation se [här](http://api.mongodb.org/java/current/).
 
-Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [se.inera.axel.mongodb.cfg](http://code.google.com/p/inera-axel/wiki/AxelKonfiguration#seineraaxelmongodbcfg).
+Om kopplingar till Mongo databasen blir en flaskhals i applikationen så kan detta justeras med hjälp av ovannämnde URI parametrarna som sätts i konfigurationsfilen [se.inera.axel.mongodb.cfg](AxelKonfiguration#seineraaxelmongodbcfg).
