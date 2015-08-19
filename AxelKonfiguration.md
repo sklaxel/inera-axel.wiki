@@ -158,11 +158,15 @@ Innehåller inställningar för shs-brokern
 | releaseStaleFetchingInProgressCron | Cron-uttryck som bestämmer när metoden releaseStaleFetchingInProgress() ska köras. För mer information gå till [Quartz-UsingCronTriggers](http://camel.apache.org/quartz.html#Quartz-UsingCronTriggers) och [Crontrigger Tutorial](http://www.quartz-scheduler.org/documentation/quartz-2.1.x/tutorials/crontrigger)| `0+0/10+*+*+*+*` |
 | archiveMessagesCron | Cron-uttryck som bestämmer när metoden för arkivering meddelanden skall köras.| `0+0/10+*+*+*+*` |
 | removeArchivedMessagesCron | Cron-uttryck som bestämmer när metoden för radering av arkiverade meddelanden ska köras.| `0+0/10+*+*+*+*` |
-| removeSuccefullyTransferedMessagesCron | Cron-uttryck som bestämmer när metoden för radering av lyckade neddelanden ska köras. | `0+0/10+*+*+*+*` |
+| removeSuccessfullyTransferredMessagesCron | Cron-uttryck som bestämmer när metoden för radering av lyckade neddelanden ska köras. | `0+0/10+*+*+*+*` |
 | removeArchivedMessageEntriesCron | Cron-uttryck som bestämmer när metoden för radering av meddelande-entries för arkiverade meddelanden ska köras. | `0+0/10+*+*+*+*` |
 | archiveMessageOldLimit | Meddelanden har funnits kortare tid än detta gränsvärde kommer att ignoreras vid körning av arkiveringsmetoden. Specificeras i sekunder. | 3600        |
 | removeArchivedMessagesOldLimit |  Meddelanden som har varit arkiverade kortare tid än detta gränsvärde kommer att ignoreras vid körning av metoden som raderar arkiverade meddelanden. Specificeras i sekunder. | 3600        |
 | removeArchivedMessageEntriesOldLimit | Meddelanden som har varit arkiverade kortare tid än detta gränsvärde kommer att ignoreras vid körning av metoden som raderar arkiverade meddelande-entries. Specificeras i sekunder. | 3600        |
+| shs.senderCertificateValidator.enabled | Valfri: ange 'true' om SenderCertificateValidation feature ska aktiveras. | true |
+| shs.senderCertificateValidator.whiteList | Valfri: ange en whitelist av IP addresser som accepteras i HTTP header 'AxelCallerIp' när SenderCertificateValidation feature är aktiverat. | 192.168.0.10, 192.168.0.11 |
+| shs.senderCertificateValidator.senderPatternInCertificate | Valfri: ange pattern som används för extrahering av sender information ifrån HTTP header 'AxelSenderCertificate' när SenderCertificateValidation feature är aktiverat. | 2.5.4.5=([^+]+) |
+
 
 #### `shs-ehcache.xml`
 
