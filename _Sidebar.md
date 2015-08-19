@@ -15,6 +15,7 @@
     * [Verifiering](AxelInstallationsVerifiering)
     * [Loggning](AxelLoggning)
     * [Övervakning](AxelOvervakning)
+    * [Säkerhet](Säkerhet)
     * [Backup](AxelBackup)
     * [Rutinunderhåll](AxelRutinUnderhall)
     * [Web Console](AxelAdministration)
