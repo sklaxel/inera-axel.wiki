@@ -23,4 +23,4 @@ Logiken är följande:
 	1. Validerar att HTTP header _AxelCallerIp_ finns med i listan av tillåtna IP addresser (property _shs.senderCertificateValidator.whiteList_).
 	2. Validerar att < _from_ > informationen i SHS label:n matchar organisationsnumret som finns i det medskickade certifikatet (HTTP header _AxelSenderCertificate_). För detta, så extraheras sender information ifrån certifikatet med hjälp av ett pattern. Pattern definieras som property _shs.senderCertificateValidator.senderPatternInCertificate_. 
 
-Om validering inte går bra så svarer Axel med HTTP 400 Bad Request _IllegalSenderException_.
+Om validering inte går bra så svarar Axel med HTTP 400 Bad Request _IllegalSenderException_.
