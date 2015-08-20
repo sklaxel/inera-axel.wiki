@@ -8,7 +8,7 @@ Ett alternativ är att använda en reverse-proxy för SHS, som därmed terminera
 
 Denna funktion är deaktiverat som standard. 
 
-När SHS meddelanden kommer in via en reverse-proxy så kan denna funktion aktiveras vid behov med hjälp av property _shs.senderCertificateValidator.enabled_. 
+När SHS meddelanden kommer in via en reverse-proxy så kan denna funktion aktiveras vid behov med hjälp av property _shs.senderCertificateValidator.enabled_ (se [se.inera.axel.shs.broker.cfg](AxelKonfiguration#seineraaxelshsbrokercfg)). 
 
 Avsändercertifikatvalideringsfunktionen är en funktion som validerar att < _from_ > informationen i SHS label:n av ett mottaget SHS meddelande stämmer överens med organisationsnumret i det mottagna certifikatet. Om detta inte stämmer överens så svarar Axel med HTTP 400 Bad Request, t.ex.:
 
