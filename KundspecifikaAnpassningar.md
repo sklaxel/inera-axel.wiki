@@ -6,14 +6,14 @@ Här samlas kundspecifika anpassningar som har gjorts för att uppfylla specifik
 
 I vanliga fall så omvandlas synkrona RIV anrop till synkrona SHS anrop. En av SHS kunderna vill ta emot enbart asynkrona SHS anrop. Därför gjordes en specialanpassning möjliggör detta.
 
-### Logiskt flöjde
+### Logiskt flöde
 
 Följande är det logiska följdet:
 
 - Ett synkront RIV meddelande sänds in till RIV-SHS bryggan.
 - RIV-SHS bryggan slår upp _SOAP Action_ och hittar den mappningen till SHS meddelande som ska göras, dvs. till vilken _< to >_ och vilken _produkt ID_ detta mappas.
 - I mappningen finns dessutom en konfigurationsparameter som kan sättas för att indikera att detta ska mappas till ett asynkront SHS meddelande. Som standard så skapas förstås synkrona SHS meddelanden.
-- Om det önskas ett asynkront SHS flöjde så behöver Axel svara till RIV avsändaren med ett _svars_ meddelande i alla fall. Därför retornerar Axel ett _dummy_ RIV svar så fort Axel har lyckats att skicka vidare det asynkrona SHS meddelande till en mottagare. Vilket _dummy_ svar som ska retorneras konfigureras som del av RIV-SHS mappningen.
+- Om det önskas ett asynkront SHS flöde så behöver Axel svara till RIV avsändaren med ett _svars_ meddelande i alla fall. Därför retornerar Axel ett _dummy_ RIV svar så fort Axel har lyckats att skicka vidare det asynkrona SHS meddelande till en mottagare. Vilket _dummy_ svar som ska retorneras konfigureras som del av RIV-SHS mappningen.
 
 ### Konfiguration av RIV-SHS mappningsparameter
 
@@ -28,7 +28,7 @@ Dels kan Axel bedrivas så att RIV och SHS endpunkterna kommunicerar direkt via 
 
 Ett alternativ är att använda en reverse-proxy för SHS, som därmed terminerar SSL. Axel får i detta fall SHS meddelanden via HTTP. För detta scenario har det implementerats en avsändercertifikatvalideringsfunktion som kan aktiveras vid behov.  
 
-### Logiskt flöjde och konfiguration
+### Logiskt flöde och konfiguration
 
 När SHS meddelanden kommer in via en reverse-proxy så kan denna funktion aktiveras vid behov med hjälp av property _shs.senderCertificateValidator.enabled_ (se [se.inera.axel.shs.broker.cfg](AxelKonfiguration#seineraaxelshsbrokercfg)). 
 
